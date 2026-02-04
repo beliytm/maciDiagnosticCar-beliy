@@ -1,0 +1,39 @@
+{
+  "application": {
+    "name": "maciDiagnostic",
+    "version": "1.0.0",
+    "logLevel": "DEBUG"
+  },
+  "timeouts": {
+    "canResponseMs": 100,
+    "canExtendedMs": 1000,
+    "ecuBootMs": 5000,
+    "flashBlockMs": 2000,
+    "securityUnlockMs": 500
+  },
+  "retries": {
+    "canSend": 3,
+    "securityUnlock": 1,
+    "dtcRead": 2,
+    "flashBlock": 5
+  },
+  "protocol": {
+    "testerPresentIntervalMs": 2000,
+    "autoTesterPresent": true,
+    "diagnosticSessionTimeoutMs": 5000,
+    "defaultBaudRate": 500000
+  },
+  "logging": {
+    "enabled": true,
+    "consoleOutput": true,
+    "fileOutput": true,
+    "logFilePath": "logs/diagnostic.log",
+    "maxLogFileSizeMb": 10,
+    "maxLogFiles": 5
+  },
+  "hardware": {
+    "defaultAdapter": "AUTO",
+    "autoConnect": false,
+    "connectionTimeoutMs": 5000
+  }
+}

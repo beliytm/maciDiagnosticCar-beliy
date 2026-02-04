@@ -1,0 +1,30 @@
+# Files GPT should NOT read (saves tokens)
+# Universal marker for any GPT/AI assistant
+
+_ref/
+build/
+cmake-build-*/
+dist/
+target/
+out/
+
+# Lock files
+*.lock
+
+# Binary files
+*.png
+*.jpg
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+
+# Generated
+*.generated.h
+*.generated.cpp
+
+# Third party
+third_party/
+external/

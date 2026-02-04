@@ -1,0 +1,182 @@
+{
+  "DME": {
+    "description": "Digital Motor Electronics (Engine Control)",
+    "canIdRequest": "0x7E0",
+    "canIdResponse": "0x7E8",
+    "protocols": ["UDS", "KWP2000"],
+    "dtcFormat": "BMW_SPECIFIC",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": true,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 1000,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "DDE": {
+    "description": "Digital Diesel Electronics",
+    "canIdRequest": "0x7E0",
+    "canIdResponse": "0x7E8",
+    "protocols": ["UDS", "KWP2000"],
+    "dtcFormat": "BMW_SPECIFIC",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": true,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 1000,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "EGS": {
+    "description": "Electronic Gearbox Control",
+    "canIdRequest": "0x7E1",
+    "canIdResponse": "0x7E9",
+    "protocols": ["UDS"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": true,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 1000,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "DSC": {
+    "description": "Dynamic Stability Control (ABS/ESP)",
+    "canIdRequest": "0x7D0",
+    "canIdResponse": "0x7D8",
+    "protocols": ["UDS"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": true,
+    "supportsFlashing": false,
+    "supportsAdaptation": true,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 500,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "KOMBI": {
+    "description": "Instrument Cluster",
+    "canIdRequest": "0x7F0",
+    "canIdResponse": "0x7F8",
+    "protocols": ["UDS", "KWP2000"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": false,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 1000,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "CAS": {
+    "description": "Car Access System",
+    "canIdRequest": "0x6F1",
+    "canIdResponse": "0x6F9",
+    "protocols": ["UDS"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": false,
+    "protocolParams": {
+      "securityLevel": "0x11",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 1000,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "FRM": {
+    "description": "Footwell Module",
+    "canIdRequest": "0x760",
+    "canIdResponse": "0x768",
+    "protocols": ["UDS"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": false,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 500,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "CIC": {
+    "description": "Car Information Computer (iDrive)",
+    "canIdRequest": "0x6F4",
+    "canIdResponse": "0x6FC",
+    "protocols": ["UDS"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": false,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 2000,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 10000
+    }
+  },
+  "JBE": {
+    "description": "Junction Box Electronics",
+    "canIdRequest": "0x7A0",
+    "canIdResponse": "0x7A8",
+    "protocols": ["UDS"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": true,
+    "supportsFlashing": true,
+    "supportsAdaptation": false,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x03",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 500,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  },
+  "ACSM": {
+    "description": "Advanced Crash Safety Module (Airbag)",
+    "canIdRequest": "0x7D2",
+    "canIdResponse": "0x7DA",
+    "protocols": ["UDS"],
+    "dtcFormat": "ISO14229",
+    "supportsCoding": false,
+    "supportsFlashing": false,
+    "supportsAdaptation": false,
+    "protocolParams": {
+      "securityLevel": "0x01",
+      "diagnosticSession": "0x01",
+      "testerPresentIntervalMs": 2000,
+      "responseTimeoutMs": 500,
+      "p2ServerMax": 50,
+      "p2StarServerMax": 5000
+    }
+  }
+}
